@@ -1,0 +1,6 @@
+#【测试环境】 python3.13.3
+#【理论 】python3即可
+pygame
+chardet
+pyqt5
+pywin32
